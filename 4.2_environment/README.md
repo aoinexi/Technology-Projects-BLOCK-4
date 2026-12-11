@@ -79,17 +79,24 @@ Lower the promotion of their AI, Grok for users of the website to lighten edge c
 1. *Organisation/Report title (Year).* [Link](https://example.org)  
 2. *Provider tool or dashboard doc.* [Link](https://example.org)
 
-> **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
-
 [1] “Expanding Global Digital Infrastructure,” US English, Mar. 03, 2026. https://www.equinix.com/data-centers/expansions (accessed Dec. 11, 2026).
+
 [2] USDataMap, “US Data Center Locations Database 2026,” USDataMap. https://usdatamap.com/company/equinix (accessed Dec. 11, 2026).
+
 [3] “Sustainability Data,” US English, Apr. 21, 2025. https://www.equinix.com/resources/data-sheets/sustainability-data-summary (accessed Dec. 11, 2026).
+
 [4] H. Khan, S. Iftikhar, S. Davy, and J. G. Breslin, “Latency–Sustainability Trade-Offs in On-Device Vs. Near-Edge Offloaded Semantic Segmentation,” Communications in Computer and Information Science, pp. 361–375, 2026, doi: 10.1007/978-3-032-25809-0_29.
+
 [5] T. B. Hewage, S. Ilager, M. R. Read, P. Arroba, and B. Rajkumar, “Carbon-Aware Resource Management for Latency-Sensitive Cloud Computing Environments: A Taxonomy and Future Directions,” Sept. 03, 2026. Accessed: Dec. 11, 2026. [Online]. Available: https://arxiv.org/abs/2609.03270v3
+
 [6] “Environmental Cost of Artificial Intelligence: Carbon, Water, and Land Footprints,” United Nations University, Nov. 12, 2026. https://unu.edu/inweh/collection/environmental-cost-of-AIs-Enrgy-Use-Carbon-water-and-land-footprints (accessed Dec. 11, 2026).s
+
 [7] GRCEditor, “Twitter and Its Heavy Digital Carbon Footprint,” Climate & Environment News, Dec. 08, 2022. https://climate-news.co.uk/2022/12/08/twitter-and-its-heavy-digital-carbon-footprint/ (accessed Dec. 11, 2026).
+
 [8] P. Marsh, “The Ecological Cost of a Tweet | Envirotec,” envirotecmagazine.com, Dec. 08, 2022. https://envirotecmagazine.com/2022/12/08/tracking-the-ecological-cost-of-a-tweet/ (accessed Dec. 11, 2026).
+
 [9] L. Lannelongue, J. Grealey, A. Bateman, and M. Inouye, “Ten Simple Rules to Make Your Computing More Environmentally Sustainable,” PLOS Computational Biology, vol. 17, no. 9, p. e1009324, Sept. 2021, doi: 10.1371/journal.pcbi.1009324.
+
 [10] lucinda, “IT Infrastructure Carbon Footprint Reduction Strategies for Businesses,” Evernex, July 2026. https://www.evernex.com/industry-guide/it-infrastructure-carbon-footprint-reduction/ (accessed Dec. 11, 2026).
 ---
 
