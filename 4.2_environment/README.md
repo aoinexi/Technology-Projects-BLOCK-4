@@ -41,22 +41,34 @@ But because of the demand of these workloads, it increases the carbon footprints
 
 ---
 
-## 3) Case B — Digital platform: <Platform name>
+## 3) Case B — Digital platform: Twitter (Currently known as X)
 
 ### 3.1 What’s public (policies, metrics)
 *Summarise what the platform or its parent company reports about energy/carbon (by scope where applicable) and any relevant targets or initiatives. Use concrete numbers where possible and cite.*
 
+- 8200 tons CO2e a year from a 2022 report (https://climate-news.co.uk/2022/12/08/twitter-and-its-heavy-digital-carbon-footprint/)
+- Single tweet post 0.026g CO2e (https://envirotecmagazine.com/2022/12/08/tracking-the-ecological-cost-of-a-tweet/)
+
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
 *Identify the dominant workloads (e.g., video streaming vs. AI inference) and describe **one** realistic way to reduce LB emissions **without harming user experience** (e.g., time‑shifting non‑urgent batch work, region choice for background analytics, demand‑shaping during dirty hours). Cite at least one supporting source.*
 
+Dominant workloads for Twitter (X) is the Grok AI and a realistic way to work to reduce LB emissions is to report carbon footprint of these computing activities [(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8452068/).
+Whilst the video streaming side of X (formerly Twitter) has higher demands from subscription users with higher quality and longer videos to process, a good way to reduce LB emissions is energy efficient improvements with cleaner energy sources and energy efficient hardware for servers and computing and monitoring how power is used in it's infrastructure [(2)](https://www.evernex.com/industry-guide/it-infrastructure-carbon-footprint-reduction/).
+
 ### 3.3 Water awareness (3–5 sentences)
 *If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
+X Corp leases capacity in QTS Data Centers in the metropolitan area of Atlanta Georgia, they also lease 50 megawatts of power capacity at Digital Realty owned Data centers in Hillsboro, Oregon as they have abundant hydroelectric power. They should report the power usage and efficiency of all their data centers not just the ones mentioned and the WUE on peak day capacity situations.
 
 ---
 
 ## 4) Two concrete recommendations (≈150–200 words total)
-- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
+- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*
+Equinix should open carbon-aware job slots, the only closely related job types are their energy and operations positions.
+Equinix have already disclosed their region level location based emissions, heat-reuse, and published their WUE of 0.91 L/kWh.
+
+  
 - **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
+Lower the promotion of their AI, Grok for users of the website to lighten edge computing loads and on-device processes of their hardware. Twitter may also implement lightweight formats with good compression such as WebP, AVIF and AV1 for more efficient loading and less demand on their systems.
 
 ---
 
@@ -67,12 +79,17 @@ But because of the demand of these workloads, it increases the carbon footprints
 
 > **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
 
+[1] 
 ---
 
 ## Optional appendix (delete if unused)
 - **Figure A1**: *Intensity vs time for two regions with your recommended window highlighted.*
 - **Data extraction notes**: *Where you pulled numbers from (page/table), any assumptions.*
+- <img width="404" height="248" alt="image" src="https://github.com/user-attachments/assets/92b81412-f123-457e-bde2-b670f9d9f8fa" />
+
 - **Glossary (one‑liners)**: *LB, MB, WUE, Scope 1/2/3.*
+- LB, Location Based
+- WUE, Water Use Efficiency
 
 ---
 
