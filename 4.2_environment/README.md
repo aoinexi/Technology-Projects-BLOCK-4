@@ -98,11 +98,17 @@ Lower the promotion of their AI, Grok for users of the website to lighten edge c
 [9] L. Lannelongue, J. Grealey, A. Bateman, and M. Inouye, “Ten Simple Rules to Make Your Computing More Environmentally Sustainable,” PLOS Computational Biology, vol. 17, no. 9, p. e1009324, Sept. 2021, doi: 10.1371/journal.pcbi.1009324.
 
 [10] lucinda, “IT Infrastructure Carbon Footprint Reduction Strategies for Businesses,” Evernex, July 2026. https://www.evernex.com/industry-guide/it-infrastructure-carbon-footprint-reduction/ (accessed Dec. 11, 2026).
+
 ---
 
 ## Optional appendix (delete if unused)
 - **Figure A1**: *Intensity vs time for two regions with your recommended window highlighted.*
 - **Data extraction notes**: *Where you pulled numbers from (page/table), any assumptions.*
+- <img width="877" height="396" alt="image" src="https://github.com/user-attachments/assets/63b749f2-caeb-42ca-8384-f57455663611" />
+
+- <img width="915" height="695" alt="image" src="https://github.com/user-attachments/assets/bb601dbd-770a-47ad-a79d-0c4a21fc1208" />
+
+
 - <img width="404" height="248" alt="image" src="https://github.com/user-attachments/assets/92b81412-f123-457e-bde2-b670f9d9f8fa" />
 
 - **Glossary (one‑liners)**: *LB, MB, WUE, Scope 1/2/3.*
