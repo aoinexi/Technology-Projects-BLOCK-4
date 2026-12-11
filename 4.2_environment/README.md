@@ -16,7 +16,7 @@ First, choose:
 
 ---
 
-## 2) Case A — Data‑centre operator: <Operator name>
+## 2) Case A — Data‑centre operator: <Equinix>
 
 ### 2.1 What they report (energy, carbon by scope, water)
 *Bullet the most recent **quantitative** facts the operator discloses. Include any notes on Scope 1/2/3, renewable/clean‑power strategy, and **water** (e.g., WUE or water‑reduction initiatives). Each item should end with an inline citation link.*
@@ -24,11 +24,20 @@ First, choose:
 - Example: "Scope 2 (location‑based) trend in region X …" (source)
 - Example: "Water reporting / WUE (if published) …" (source)
 
+- 282 Data Centers situated world wide (https://www.equinix.com/data-centers/expansions)
+- 95 Data Centers in the US with 2,785 MW (https://usdatamap.com/company/equinix)
+- 4.6 billion litres of water consumed in 2024 with 0.95 WUE efficiency (https://www.equinix.com/resources/data-sheets/sustainability-data-summary)
+
 ### 2.2 LB vs MB in practice (2–4 sentences)
 *Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
 
+Location based emissions quantify scope 2 GHG emissions on average energy generation emission factors for geographic locations applied to any electricty grid and shows intensity of grids where operations occur. Whilst the market based emissions are from GHG emission rate in contractual instruments for Scope 2 Quality Criteria applying to any operations in markets that provide consumer choice of different electric productions or data and show corporate procurement actions and opportunities to influence electricity suppliers and supply. Location based method is more useful for engineers so risk and opportunities are aligned with local grid resources and emissions.
+
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
 *Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
+
+Latency sensitive tasks need quick responses which are done with on-device processes or near-edge offloading computing. On-device processing maintains consistency latency in even suboptimal network conditions, while offloading enhances accuracy and throughput in optimal network environments [(1)](https://researchprofiles.tudublin.ie/en/publications/latencysustainability-trade-offs-inon-device-vs-near-edge-offload/).
+But because of the demand of these workloads, it increases the carbon footprints forcing carbon-aware techniques are needed to exploit application-specific opportunities to reduce operational and embodied carbon footprints. [(2)](https://arxiv.org/abs/2609.03270) Whilst water withdrawals integrated to demanding processes and workloads are still a challenge [(3)](https://unu.edu/inweh/collection/environmental-cost-of-AIs-Enrgy-Use-Carbon-water-and-land-footprints) that latency should be stable and streamlined so that carbon trade offs and water usage are minimized.
 
 ---
 
